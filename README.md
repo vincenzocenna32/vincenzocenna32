@@ -1,16 +1,15 @@
-## Hi there 👋
+# Vincenzo Cennamo
 
-<!--
-**vincenzocenna32/vincenzocenna32** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Studio Ingegneria e Scienze Informatiche per la Cybersecurity all'Università Parthenope. Qui raccolgo progetti universitari di sviluppo software, basi di dati, mobile e sicurezza.
 
-Here are some ideas to get you started:
+## Progetti selezionati
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Progetto | Cosa fa | Cosa si può consultare |
+| --- | --- | --- |
+| **SafePass** | Progetta accessi temporanei a risorse con approvazione, revoca e audit. | [Flusso e scelte di sicurezza](https://github.com/vincenzocenna32/safepass) · progettazione |
+| **Gestione noleggio veicoli** | Modella disponibilità, prenotazioni, contratti e cauzioni. | [Scheda tecnica](portfolio/basi-di-dati.md) · prototipo accademico |
+| **Grafico Funzioni** | App Android per visualizzare grafici di funzioni. | [Scheda e codice accademico](portfolio/graficofunzioni.md) · app Android |
+| **iOS Sport** | Prototipo SwiftUI con fotocamera e rilevamento della mano. | [Scheda tecnica](portfolio/ios-sport.md) · prototipo iOS |
+| **Cloud for Life** | Studia un servizio di archiviazione cloud e collaborazione. | [Concept e modello di business](https://github.com/vincenzocenna32/cloud4life) · studio di fattibilità |
+
+Le schede distinguono tra applicazioni, prototipi e progetti di design. Le copie di lavoro con materiali non destinati al portfolio restano private.
