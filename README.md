@@ -13,3 +13,8 @@ Studio Ingegneria e Scienze Informatiche per la Cybersecurity all'Università Pa
 | **Cloud for Life** | Studia un servizio di archiviazione cloud e collaborazione. | [Concept e modello di business](https://github.com/vincenzocenna32/cloud4life) · studio di fattibilità |
 
 Le schede distinguono tra applicazioni, prototipi e progetti di design. Le copie di lavoro con materiali non destinati al portfolio restano private.
+
+
+## Progetti personali
+
+- **C. Motori** · Progetto dimostrativo non su commessa: vetrina auto e gestionale con catalogo, agenda, incassi ed esportazione Excel. I sorgenti non sono pubblici.
